@@ -23,7 +23,7 @@ log = logging.getLogger(__name__)
 
 
 def _on_off(
-        val: bool) -> Literal['on', 'off']:  # ruff:ignore[boolean-type-hint-positional-argument]
+        val: bool) -> Literal['on', 'off']:  # ruff:ignore[boolean-annotated-positional-parameter]
     """
     Convert a boolean value to ``'on'`` or ``'off'``.
 
